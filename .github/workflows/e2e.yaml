@@ -51,7 +51,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y --no-install-recommends musl-tools
 
       - name: Cache cargo dependencies
-        uses: firestoned/github-actions/rust/cache-cargo@f52366c4f57f0110012035ac1bcd0bee4075b3e9 # v1.4.0
+        uses: firestoned/github-actions/rust/cache-cargo@a85380cadeed1b645728d93e539ad15f4e1f7b47 # v1.4.1
 
       # Docker and kubectl ship on ubuntu-latest; `make kind-install` fetches the
       # pinned kind CLI (checksum verified). The target tears the cluster down
